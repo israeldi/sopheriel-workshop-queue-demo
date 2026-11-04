@@ -1,0 +1,239 @@
+{
+  "checked_at_utc": "2026-11-04T04:23:12.385Z",
+  "browser": "ChatGPT in-app browser through CUA",
+  "checks": [
+    {
+      "name": "Initial seed and totals",
+      "pass": true,
+      "evidence": "Four visible job rows; totals2queued/1inprogress/1done from live snapshot.",
+      "checked_at_utc": "2026-11-04T04:14:09.428Z"
+    },
+    {
+      "name": "Seed zero estimate is visible",
+      "pass": true,
+      "evidence": "WQ-102\nService the shared coffee grinder\nTern Café·This week\nQueued\n$0.00",
+      "checked_at_utc": "2026-11-04T04:14:09.447Z"
+    },
+    {
+      "name": "Queued filter",
+      "pass": true,
+      "evidence": "Queued filter leaves two visible jobs.",
+      "checked_at_utc": "2026-11-04T04:14:09.784Z"
+    },
+    {
+      "name": "Case-insensitive customer search within filter",
+      "pass": true,
+      "evidence": "WQ-102\nService the shared coffee grinder\nTern Café·This week\nQueued\n$0.00",
+      "checked_at_utc": "2026-11-04T04:14:28.253Z"
+    },
+    {
+      "name": "No-results state",
+      "pass": true,
+      "evidence": "No matching jobs, meaningful recovery button.",
+      "checked_at_utc": "2026-11-04T04:14:28.387Z"
+    },
+    {
+      "name": "No-results recovery resets filters",
+      "pass": true,
+      "evidence": "Show all jobs restores four rows.",
+      "checked_at_utc": "2026-11-04T04:14:28.711Z"
+    },
+    {
+      "name": "Editor initial focus",
+      "pass": true,
+      "evidence": "Opening an existing job focuses the labelled title field.",
+      "checked_at_utc": "2026-11-04T04:15:04.756Z"
+    },
+    {
+      "name": "Cancel discards edits",
+      "pass": true,
+      "evidence": "WQ-104\nCalibrate the label printer\nAster Workshop·Today\nQueued\n$45.00",
+      "checked_at_utc": "2026-11-04T04:15:05.136Z"
+    },
+    {
+      "name": "Reopening restores committed values",
+      "pass": true,
+      "evidence": "Estimate field is45.00 after cancel/reopen.",
+      "checked_at_utc": "2026-11-04T04:15:05.562Z"
+    },
+    {
+      "name": "Enter submits zero estimate",
+      "pass": true,
+      "evidence": "WQ-104\nCalibrate the label printer\nAster Workshop·Today\nQueued\n$0.00",
+      "checked_at_utc": "2026-11-04T04:15:06.380Z"
+    },
+    {
+      "name": "Form submission stays on app",
+      "pass": true,
+      "evidence": "Enter caused no GET navigation or query parameters.",
+      "checked_at_utc": "2026-11-04T04:15:06.420Z"
+    },
+    {
+      "name": "Invalid estimate rejected: 12.345",
+      "pass": true,
+      "evidence": "Use a non-negative amount with up to two decimal places, such as 0 or 12.50.",
+      "checked_at_utc": "2026-11-04T04:15:07.367Z"
+    },
+    {
+      "name": "Invalid estimate rejected: -1",
+      "pass": true,
+      "evidence": "Use a non-negative amount with up to two decimal places, such as 0 or 12.50.",
+      "checked_at_utc": "2026-11-04T04:15:07.757Z"
+    },
+    {
+      "name": "Invalid estimate rejected: blank",
+      "pass": true,
+      "evidence": "Use a non-negative amount with up to two decimal places, such as 0 or 12.50.",
+      "checked_at_utc": "2026-11-04T04:15:08.178Z"
+    },
+    {
+      "name": "Decimal amount and status commit together",
+      "pass": true,
+      "evidence": "WQ-104\nCalibrate the label printer\nAster Workshop·Today\nIn progress\n$12.34",
+      "checked_at_utc": "2026-11-04T04:16:02.695Z"
+    },
+    {
+      "name": "Status change updates counts",
+      "pass": true,
+      "evidence": "After movingWQ104,Queued1/Inprogress2/Done1.",
+      "checked_at_utc": "2026-11-04T04:16:02.703Z"
+    },
+    {
+      "name": "Failed save leaves committed job unchanged",
+      "pass": true,
+      "evidence": "Demo save failed. Your edits are still here. Retry or cancel.",
+      "checked_at_utc": "2026-11-04T04:16:48.588Z"
+    },
+    {
+      "name": "Failed save retains draft fields",
+      "pass": true,
+      "evidence": "Title,notes,andDone selection retained in open editor.",
+      "checked_at_utc": "2026-11-04T04:16:48.613Z"
+    },
+    {
+      "name": "Retry commits retained draft once",
+      "pass": true,
+      "evidence": "WQ-104\nCalibrate label printer — verified retry\nAster Workshop·Today\nDone\n$12.34",
+      "checked_at_utc": "2026-11-04T04:16:49.408Z"
+    },
+    {
+      "name": "Committed edits persist after reload",
+      "pass": true,
+      "evidence": "Reload preserved edited title,12.34estimate,andDone status.",
+      "checked_at_utc": "2026-11-04T04:16:49.465Z"
+    },
+    {
+      "name": "Escape cancels and returns focus",
+      "pass": true,
+      "evidence": "Active element afterEscape: {\"label\":\"Edit WQ-103: Refresh the entrance signage\",\"tag\":\"BUTTON\"}",
+      "checked_at_utc": "2026-11-04T04:16:49.944Z"
+    },
+    {
+      "name": "New job requires a title",
+      "pass": true,
+      "evidence": "Give the job a title. Error linked to title input.",
+      "checked_at_utc": "2026-11-04T04:17:22.568Z"
+    },
+    {
+      "name": "New job requires a customer",
+      "pass": true,
+      "evidence": "Empty customer rejected without losing the title.",
+      "checked_at_utc": "2026-11-04T04:17:23.023Z"
+    },
+    {
+      "name": "Save has a visible pending state",
+      "pass": true,
+      "evidence": "Saved liveAXsnapshot shows disabled form,Cancel,andSaving controls.",
+      "checked_at_utc": "2026-11-04T04:18:14.847Z"
+    },
+    {
+      "name": "New job commits a zero estimate",
+      "pass": true,
+      "evidence": "WQ-105\nInspect the sample label roll\nFictional Bench·Today\nQueued\n$0.00",
+      "checked_at_utc": "2026-11-04T04:18:14.958Z"
+    },
+    {
+      "name": "Repeated Enter creates only one job",
+      "pass": true,
+      "evidence": "TwoEnterkeys duringonependingcreate yielded one WQ106 and six total rows.",
+      "checked_at_utc": "2026-11-04T04:18:16.188Z"
+    },
+    {
+      "name": "375px queue has no horizontal overflow",
+      "pass": true,
+      "evidence": "{\"documentWidth\":375,\"rows\":[{\"left\":17,\"right\":358,\"width\":341},{\"left\":17,\"right\":358,\"width\":341},{\"left\":17,\"right\":358,\"width\":341},{\"left\":17,\"right\":358,\"width\":341},{\"left\":17,\"right\":358,\"width\":341},{\"left\":17,\"right\":358,\"width\":341}],\"viewport\":{\"height\":812,\"width\":375}}",
+      "checked_at_utc": "2026-11-04T04:19:00.490Z"
+    },
+    {
+      "name": "375px edit preserves a five-cent estimate",
+      "pass": true,
+      "evidence": "WQ-104\nCalibrate label printer — verified retry\nAster Workshop·Today\nDone\n$0.05",
+      "checked_at_utc": "2026-11-04T04:19:02.797Z"
+    },
+    {
+      "name": "320px queue and filters fit",
+      "pass": true,
+      "evidence": "{\"buttonRects\":[{\"left\":33,\"right\":99.640625},{\"left\":116.6171875,\"right\":185.046875},{\"left\":202.0234375,\"right\":287},{\"left\":33,\"right\":88.2578125}],\"docWidth\":320,\"width\":320}",
+      "checked_at_utc": "2026-11-04T04:19:03.018Z"
+    },
+    {
+      "name": "320px editor stays inside viewport",
+      "pass": true,
+      "evidence": "{\"dialog\":{\"bottom\":699.6953125,\"left\":18,\"right\":302,\"top\":40.3046875},\"save\":{\"bottom\":684.6953125,\"left\":208.46875,\"right\":283,\"top\":641.6953125},\"width\":320}",
+      "checked_at_utc": "2026-11-04T04:19:03.329Z"
+    },
+    {
+      "name": "Reset restores the original synthetic dataset",
+      "pass": true,
+      "evidence": "Reset restored four seed jobs, originaltitle,and45.00 estimate.",
+      "checked_at_utc": "2026-11-04T04:20:53.057Z"
+    },
+    {
+      "name": "Portable HTML boots with the restored dataset",
+      "pass": true,
+      "evidence": "Self-containedHTML at/work-sample.html renderedfourrestoredjobs.",
+      "checked_at_utc": "2026-11-04T04:23:09.808Z"
+    },
+    {
+      "name": "Portable HTML saves and reloads",
+      "pass": true,
+      "evidence": "WQ-102\nService the shared coffee grinder\nTern Café·This week\nQueued\n$0.30",
+      "checked_at_utc": "2026-11-04T04:23:11.250Z"
+    },
+    {
+      "name": "No captured browser console errors or warnings",
+      "pass": true,
+      "evidence": "[]",
+      "checked_at_utc": "2026-11-04T04:23:11.253Z"
+    }
+  ],
+  "passed": true,
+  "observation_corrections": [
+    {
+      "name": "Case-insensitive customer search within filter",
+      "pass": false,
+      "evidence": "TERN with Queued filter returns WQ102.",
+      "checked_at_utc": "2026-11-04T04:14:09.875Z",
+      "correction": "The AX diff omitted the surviving unchanged row; revalidate the same state against its live row text."
+    },
+    {
+      "name": "Status selector",
+      "correction": "getByLabel exact lookup returned no match; current DOM exposes a labelled combobox Status. Use that observed semantic role."
+    },
+    {
+      "name": "Save has a visible pending state",
+      "pass": false,
+      "evidence": "Saving state shown; form and cancel controls disabled.",
+      "checked_at_utc": "2026-11-04T04:17:23.385Z",
+      "correction": "Observed native AX uses disabled, not dimmed. The retained snapshot explicitly shows disabled Saving and Cancel controls."
+    }
+  ],
+  "console": [],
+  "limits": [
+    "Syntheticselfproject,notclientworkorprofessionalReacthistory",
+    "Simulatedasynchronoussaveandfailure;browserlocalstorageonly",
+    "No livebackend/authentication/payment/productionservice",
+    "No physicaldevice,otherbrowser,screen-readerora11yconformanceaudit",
+    "PortableHTMLtestedthroughlocalhostHTTP;file-originstoragebehaviorunverified"
+  ]
+}

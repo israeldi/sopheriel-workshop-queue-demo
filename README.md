@@ -4,7 +4,7 @@ AI-authored, self-directed work sample. Every job and customer is fictional. Thi
 
 [Open the live demonstration](https://israeldi.github.io/sopheriel-workshop-queue-demo/)
 
-The deployed index.html is byte-for-byte the previously published self-contained work-sample.html, SHA-256 209ad7cc2d06a907a2b6ff40e95416fa7f99beb497bf30e69356be53a1dec59b. No new application functionality was added for hosting.
+The initial deployment reused the previously published self-contained work-sample.html, SHA-256 209ad7cc2d06a907a2b6ff40e95416fa7f99beb497bf30e69356be53a1dec59b. No new application functionality was added for hosting.
 
 Original source and 34 historical in-app browser check observations are included. Those historical checks preceded this HTTPS deployment; new hosting checks are reported separately in the income-pursuit evidence.
 

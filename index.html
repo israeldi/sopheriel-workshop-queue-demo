@@ -109,6 +109,24 @@ Error generating stack: `+a.message+`
 </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Workshop Queue demo</h1>
+        <p class="intro-copy">A React work sample for tracking fictional workshop jobs, customer details, and estimates in US dollars.</p>
+      </div>
+    </section>
+    <section class="queue" id="jobs" aria-labelledby="queue-title">
+      <div class="queue-heading">
+        <div>
+          <h2 id="queue-title">Track jobs from queued to done</h2>
+          <p>Filter by status, search by job or customer, and open a job to change its details or estimate. The demo stores changes in this browser and lets you simulate a failed save.</p>
+          <p><a href="https://github.com/israeldi/sopheriel-workshop-queue-demo">View the source and browser verification for Workshop Queue</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
   </body>
 </html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retry a Failed Save in the Workshop Queue Demo</title>
+  <meta name="description" content="Try a simulated save failure in the Workshop Queue React demo, inspect the retained draft, and see what happens when you retry or cancel.">
+  <link rel="canonical" href="https://israeldi.github.io/sopheriel-workshop-queue-demo/guides/retry-a-save/">
+  <link rel="alternate" type="application/atom+xml" title="Workshop Queue save walkthrough updates" href="https://github.com/israeldi/sopheriel-workshop-queue-demo/commits/main/guides/retry-a-save.atom">
+  <style>
+    :root { color:#253c34; background:#f5f6f2; font: 16px/1.55 system-ui,sans-serif; }
+    * { box-sizing:border-box; }
+    body { margin:0; }
+    main { margin:0 auto; max-width:47rem; padding:2rem 1.25rem 3rem; }
+    header { border-bottom:1px solid #cdd8ce; padding-bottom:1.25rem; }
+    a { color:#244f3d; text-underline-offset:.2em; }
+    a:focus-visible { outline:3px solid #3f8060; outline-offset:4px; }
+    h1 { font: 500 clamp(2.4rem, 8vw, 4rem)/1.05 Georgia,serif; margin:.8rem 0 .65rem; }
+    h2 { font-size:1.16rem; line-height:1.3; margin:1.55rem 0 .7rem; }
+    p,li { max-width:39rem; }
+    .open-demo { display:inline-block; background:#244f3d; color:#fff; padding:.7rem 1rem; border-radius:.5rem; text-decoration:none; font-weight:650; }
+    ol { margin:0; padding-left:1.65rem; }
+    li { padding-left:.27rem; margin-bottom:.6rem; }
+    blockquote { margin:1rem 0; padding:.75rem 1rem; border-left:3px solid #3f8060; background:#fff; }
+    .outcomes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .outcomes section { padding:1rem; border:1px solid #cdd8ce; border-radius:.6rem; background:#fff; }
+    .outcomes h3 { margin:0; font-size:1rem; }
+    .outcomes p { margin:.5rem 0 0; }
+    footer { margin-top:1.6rem; padding-top:1rem; border-top:1px solid #cdd8ce; font-size:.92rem; }
+    @media(max-width:36rem) { .outcomes { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../../">Workshop Queue</a>
+      <h1>Retry or cancel a failed save</h1>
+      <p>The Workshop Queue is a fictional job-tracking demo. This walkthrough shows the difference between a draft still open in the editor and a change saved in the browser.</p>
+      <a class="open-demo" href="../../#jobs" target="_blank" rel="noopener">Open the live queue in a new tab</a>
+    </header>
+    <section aria-labelledby="simulate">
+      <h2 id="simulate">Simulate the failure</h2>
+      <ol>
+        <li>Start in a fresh private browser session to use the four sample jobs. Find <strong>WQ-104 · Calibrate the label printer</strong> and note its <strong>$45.00</strong> estimate.</li>
+        <li>Open <strong>Demo controls</strong> below the queue and select <strong>Fail the next save</strong>.</li>
+        <li>Open WQ-104, set <strong>Estimate (USD)</strong> to <strong>12.50</strong>, and select <strong>Save job</strong>.</li>
+      </ol>
+      <blockquote>Demo save failed. Your edits are still here. Retry or cancel.</blockquote>
+      <p>The editor stays open with <strong>12.50</strong> in the estimate field. At this point the draft is still in the editor.</p>
+    </section>
+    <section aria-labelledby="choice">
+      <h2 id="choice">Choose what happens to the draft</h2>
+      <div class="outcomes">
+        <section>
+          <h3>Retry</h3>
+          <p>Select <strong>Save job</strong> again without retyping the estimate. The editor closes and WQ-104 shows <strong>$12.50</strong>. The queue still has four jobs. Reload the queue to check that the updated estimate persists in the same browser.</p>
+        </section>
+        <section>
+          <h3>Cancel</h3>
+          <p>After the simulated failure, select <strong>Cancel changes</strong>. The editor closes and WQ-104 still shows its earlier estimate. In a fresh private session that estimate is <strong>$45.00</strong>.</p>
+        </section>
+      </div>
+      <p>To try both outcomes from the original sample, start a fresh private session for the second run. All jobs and saves in this walkthrough are local demo data.</p>
+    </section>
+    <footer><a href="https://github.com/israeldi/sopheriel-workshop-queue-demo/commits/main/guides/retry-a-save.atom">Follow changes to this walkthrough in an Atom reader</a></footer>
+  </main>
+</body>
+</html>
